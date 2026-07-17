@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gojuru Sathwika Reddy | Portfolio</title>
+  
+  <!-- Google Fonts: Fraunces & Karla -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS for layout and utility classes -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Favicon using SVG Data URI with Initials -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231e3a27'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='42' font-weight='bold' fill='%23d8f3dc'%3EGSR%3C/text%3E%3C/svg%3E">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Fraunces', 'serif'],
+            sans: ['Karla', 'sans-serif'],
+          },
+          colors: {
+            forest: {
+              50: '#f2f7f4',
+              100: '#e1ede5',
+              200: '#c5dbce',
+              300: '#9dbfae',
+              400: '#6f9d8a',
+              500: '#4d806c',
+              600: '#3a6655',
+              700: '#2f5245',
+              800: '#1e3a27', // Deep forest
+              900: '#14261b',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom fine-tunings and scroll behaviors */
+    body {
+      background-color: #faf9f6;
+      color: #1c2a21;
+    }
+    
+    .nav-link.active {
+      color: #2f5245;
+      font-weight: 700;
+      border-left: 3px solid #2f5245;
+      padding-left: 12px;
+    }
+    
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f1f1;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #3a6655;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-forest-200 selection:text-forest-900">
+
+  <!-- Main Container: Sticky Sidebar Layout -->
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    
+    <!-- LEFT SIDEBAR -->
+    <aside class="w-full lg:w-80 lg:fixed lg:h-screen lg:border-r border-forest-100 flex flex-col justify-between p-8 bg-forest-50 z-20">
+      
+      <!-- Top info / branding -->
+      <div>
+        <div class="space-y-4">
+          <div class="h-12 w-12 rounded-xl bg-forest-800 flex items-center justify-center text-forest-100 font-serif text-xl font-bold">
+            GSR
+          </div>
+          <div>
+            <h1 class="font-serif text-3xl font-bold tracking-tight text-forest-800">Sathwika Reddy</h1>
+            <p class="text-sm font-medium text-forest-600 mt-1 uppercase tracking-wider">Cyber Security Student</p>
+          </div>
+        </div>
+
+        <!-- Navigation items with interactive scrolling indicators -->
+        <nav class="mt-12 hidden lg:block">
+          <ul class="space-y-4 text-forest-500 font-medium text-sm">
+            <li>
+              <a href="#about" class="nav-link block py-1 hover:text-forest-800 transition-colors pl-4 border-l-2 border-transparent">About</a>
+            </li>
+            <li>
+              <a href="#education" class="nav-link block py-1 hover:text-forest-800 transition-colors pl-4 border-l-2 border-transparent">Education</a>
+            </li>
+            <li>
+              <a href="#skills" class="nav-link block py-1 hover:text-forest-800 transition-colors pl-4 border-l-2 border-transparent">Skills</a>
+            </li>
+            <li>
+              <a href="#projects" class="nav-link block py-1 hover:text-forest-800 transition-colors pl-4 border-l-2 border-transparent">Projects</a>
+            </li>
+            <li>
+              <a href="#credentials" class="nav-link block py-1 hover:text-forest-800 transition-colors pl-4 border-l-2 border-transparent">Credentials</a>
+            </li>
+            <li>
+              <a href="#contact" class="nav-link block py-1 hover:text-forest-800 transition-colors pl-4 border-l-2 border-transparent">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Bottom Contacts -->
+      <div class="mt-8 lg:mt-0 pt-6 border-t border-forest-100 space-y-4">
+        <div class="flex items-center space-x-3 text-sm text-forest-700">
+          <i data-lucide="map-pin" class="w-4 h-4 text-forest-600"></i>
+          <span>Hyderabad, India</span>
+        </div>
+        
+        <div class="flex items-center space-x-3 text-sm text-forest-700">
+          <i data-lucide="mail" class="w-4 h-4 text-forest-600"></i>
+          <a href="mailto:sathwikareddygojuru@gmail.com" class="hover:underline hover:text-forest-900">sathwikareddygojuru@gmail.com</a>
+        </div>
+
+        <!-- Quick Social Connect -->
+        <div class="flex items-center space-x-4 pt-2">
+          <a href="https://github.com/sathwikareddygojuru" target="_blank" rel="noopener noreferrer" class="p-2 rounded-full bg-forest-100 hover:bg-forest-800 hover:text-white transition-all text-forest-800" aria-label="GitHub profile">
+            <i data-lucide="github" class="w-4 h-4"></i>
+          </a>
+          <a href="mailto:sathwikareddygojuru@gmail.com" class="p-2 rounded-full bg-forest-100 hover:bg-forest-800 hover:text-white transition-all text-forest-800" aria-label="Email directly">
+            <i data-lucide="mail" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- RIGHT SCROLLING CONTENT -->
+    <main class="flex-1 lg:ml-80 max-w-5xl px-6 lg:px-16 py-12 space-y-24">
+
+      <!-- HERO / ABOUT SECTION -->
+      <section id="about" class="pt-6 lg:pt-16 space-y-6">
+        <div class="inline-block px-3 py-1 bg-forest-100 text-forest-800 rounded-full text-xs font-semibold uppercase tracking-widest">
+          Portfolio
+        </div>
+        
+        <!-- Large Editorial Headline -->
+        <h2 class="font-serif text-4xl lg:text-6xl font-semibold text-forest-800 leading-tight">
+          Combining analytical depth with the art of cyber defense.
+        </h2>
+
+        <p class="text-lg lg:text-xl text-forest-700 font-light leading-relaxed max-w-3xl">
+          I am a driven Computer Science Engineering student specializing in <strong class="font-semibold text-forest-800">Cyber Security</strong>. 
+          With hands-on experience applying Machine Learning to critical threat log analysis, 
+          I dedicate myself to engineering systems that are secure by design.
+        </p>
+
+        <!-- Brief highlight banner -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-6">
+          <div class="p-5 border border-forest-100 rounded-2xl bg-white shadow-sm flex items-start space-x-4">
+            <div class="p-3 bg-forest-50 text-forest-700 rounded-xl">
+              <i data-lucide="shield-check" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h4 class="font-serif font-bold text-forest-800">CTF Finalist</h4>
+              <p class="text-xs text-forest-600 mt-1">Ranked 69 in UNI6CTF 1.0 National Level Competition (2026)</p>
+            </div>
+          </div>
+
+          <div class="p-5 border border-forest-100 rounded-2xl bg-white shadow-sm flex items-start space-x-4">
+            <div class="p-3 bg-forest-50 text-forest-700 rounded-xl">
+              <i data-lucide="award" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h4 class="font-serif font-bold text-forest-800">IIT Hyderabad Bootcamp</h4>
+              <p class="text-xs text-forest-600 mt-1">Specialized training in 5G Security (ISEA Phase-III)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION SECTION -->
+      <section id="education" class="space-y-8 scroll-mt-12">
+        <div class="flex items-center space-x-4">
+          <h3 class="font-serif text-2xl lg:text-3xl font-bold text-forest-800">Education</h3>
+          <div class="h-px bg-forest-100 flex-grow"></div>
+        </div>
+
+        <div class="relative border-l-2 border-forest-100 pl-6 space-y-12">
+          
+          <!-- B.Tech Card -->
+          <div class="relative">
+            <!-- Bullet point indicator -->
+            <div class="absolute -left-[31px] top-1.5 h-4 w-4 rounded-full border-4 border-forest-50 bg-forest-800"></div>
+            <div class="space-y-2">
+              <span class="text-sm font-semibold text-forest-600 bg-forest-50 px-2 py-1 rounded">2023 — Present</span>
+              <h4 class="font-serif text-xl font-bold text-forest-800">Bachelor of Technology</h4>
+              <p class="text-sm text-forest-700 font-medium">Computer Science Engineering (Cyber Security)</p>
+              <p class="text-sm text-forest-500">Geethanjali College of Engineering, Hyderabad</p>
+              <div class="inline-flex items-center space-x-1.5 text-xs font-semibold bg-forest-100 text-forest-800 px-2.5 py-1 rounded-full mt-1">
+                <span>Cumulative CGPA:</span>
+                <span>8.0 / 10</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Intermediate Card -->
+          <div class="relative">
+            <!-- Bullet point indicator -->
+            <div class="absolute -left-[31px] top-1.5 h-4 w-4 rounded-full border-4 border-forest-50 bg-forest-800"></div>
+            <div class="space-y-2">
+              <span class="text-sm font-semibold text-forest-600 bg-forest-50 px-2 py-1 rounded">2021 — 2023</span>
+              <h4 class="font-serif text-xl font-bold text-forest-800">Intermediate Education (MPC)</h4>
+              <p class="text-sm text-forest-700 font-medium">Vignan Junior College, Hyderabad</p>
+              <div class="inline-flex items-center space-x-1.5 text-xs font-semibold bg-forest-100 text-forest-800 px-2.5 py-1 rounded-full mt-1">
+                <span>Score:</span>
+                <span>97.4%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS SECTION -->
+      <section id="skills" class="space-y-8 scroll-mt-12">
+        <div class="flex items-center space-x-4">
+          <h3 class="font-serif text-2xl lg:text-3xl font-bold text-forest-800">Technical Arsenal</h3>
+          <div class="h-px bg-forest-100 flex-grow"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          
+          <!-- Category Card -->
+          <div class="p-6 bg-white border border-forest-100 rounded-2xl shadow-sm space-y-4">
+            <h4 class="font-serif text-lg font-bold text-forest-800 flex items-center space-x-2">
+              <span class="p-1.5 bg-forest-50 text-forest-700 rounded-lg"><i data-lucide="terminal" class="w-4 h-4"></i></span>
+              <span>Languages</span>
+            </h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 bg-forest-50 text-forest-800 rounded-full text-xs font-medium">Java</span>
+              <span class="px-3 py-1 bg-forest-50 text-forest-800 rounded-full text-xs font-medium">Python</span>
+              <span class="px-3 py-1 bg-forest-50 text-forest-800 rounded-full text-xs font-medium">C</span>
+              <span class="px-3 py-1 bg-forest-50 text-forest-800 rounded-full text-xs font-medium">SQL / MySQL</span>
+            </div>
+          </div>
+
+          <!-- Category Card -->
+          <div class="p-6 bg-white border border-forest-100 rounded-2xl shadow-sm space-y-4">
+            <h4 class="font-serif text-lg font-bold text-forest-800 flex items-center space-x-2">
+              <span class="p-1.5 bg-forest-50 text-forest-700 rounded-lg"><i data-lucide="globe" class="w-4 h-4"></i></span>
+              <span>Web & Cloud Development</span>
+            </h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 bg-forest-50 text-forest-800 rounded-full text-xs font-medium">HTML5</span>
+              <span class="px-3 py-1 bg-forest-50 text-forest-800 rounded-full text-xs font-medium">CSS3</span>
+              <span class="px-3 py-1 bg-forest-50 text-forest-800 rounded-full text-xs font-medium">JavaScript</span>
+              <span class="px-3 py-1 bg-forest-50 text-forest-800 rounded-full text-xs font-medium">Node.js</span>
+            </div>
+          </div>
+
+          <!-- Category Card -->
+          <div class="p-6 bg-white border border-forest-100 rounded-2xl shadow-sm space-y-4">
+            <h4 class="font-serif text-lg font-bold text-forest-800 flex items-center space-x-2">
+              <span class="p-1.5 bg-forest-50 text-forest-700 rounded-lg"><i data-lucide="tool" class="w-4 h-4"></i></span>
+              <span>Tools & Platforms</span>
+            </h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 bg-forest-50 text-forest-800 rounded-full text-xs font-medium">VS Code</span>
+              <span class="px-3 py-1 bg-forest-50 text-forest-800 rounded-full text-xs font-medium">NetBeans</span>
+              <span class="px-3 py-1 bg-forest-50 text-forest-800 rounded-full text-xs font-medium">GitHub</span>
+            </div>
+          </div>
+
+          <!-- Category Card -->
+          <div class="p-6 bg-white border border-forest-100 rounded-2xl shadow-sm space-y-4">
+            <h4 class="font-serif text-lg font-bold text-forest-800 flex items-center space-x-2">
+              <span class="p-1.5 bg-forest-50 text-forest-700 rounded-lg"><i data-lucide="brain" class="w-4 h-4"></i></span>
+              <span>Focus Paradigms</span>
+            </h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 bg-forest-50 text-forest-800 rounded-full text-xs font-medium">Data Structures (DSA)</span>
+              <span class="px-3 py-1 bg-forest-50 text-forest-800 rounded-full text-xs font-medium">Machine Learning</span>
+              <span class="px-3 py-1 bg-forest-50 text-forest-800 rounded-full text-xs font-medium">Anomaly Detection</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION -->
+      <section id="projects" class="space-y-8 scroll-mt-12">
+        <div class="flex items-center space-x-4">
+          <h3 class="font-serif text-2xl lg:text-3xl font-bold text-forest-800">Featured Projects</h3>
+          <div class="h-px bg-forest-100 flex-grow"></div>
+        </div>
+
+        <div class="space-y-6">
+
+          <!-- Project 1: Log Analysis -->
+          <div class="p-8 bg-white border border-forest-100 rounded-3xl shadow-sm hover:border-forest-400 transition-all group flex flex-col md:flex-row gap-6">
+            <div class="md:w-2/3 space-y-4">
+              <div class="inline-block px-2.5 py-1 bg-rose-50 text-rose-800 rounded-md text-xs font-semibold uppercase tracking-wider">
+                Security PBL Project
+              </div>
+              <h4 class="font-serif text-xl font-bold text-forest-800 group-hover:text-forest-600 transition-colors">
+                Cyber Security Log Analysis Platform Using Machine Learning
+              </h4>
+              <p class="text-sm text-forest-600 leading-relaxed">
+                Designed and engineered a pipeline capable of parsing, preprocessing, and training ML classification algorithms against system and network log architectures to identify anomalies and suspicious actors. Built specifically for Information Security course execution.
+              </p>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 bg-forest-50 text-forest-700 text-xs rounded">Machine Learning</span>
+                <span class="px-2 py-0.5 bg-forest-50 text-forest-700 text-xs rounded">Python</span>
+                <span class="px-2 py-0.5 bg-forest-50 text-forest-700 text-xs rounded">Log Analysis</span>
+              </div>
+            </div>
+            <div class="md:w-1/3 flex flex-col justify-between items-start md:items-end md:text-right">
+              <span class="text-xs font-semibold text-forest-400">May — June 2025</span>
+              <a href="https://github.com/sathwikareddygojuru" target="_blank" class="mt-4 flex items-center space-x-2 text-sm font-semibold text-forest-800 hover:text-forest-600 transition-colors">
+                <span>View Source</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 2: Emotional Analysis -->
+          <div class="p-8 bg-white border border-forest-100 rounded-3xl shadow-sm hover:border-forest-400 transition-all group flex flex-col md:flex-row gap-6">
+            <div class="md:w-2/3 space-y-4">
+              <div class="inline-block px-2.5 py-1 bg-amber-50 text-amber-800 rounded-md text-xs font-semibold uppercase tracking-wider">
+                NLP Pipeline
+              </div>
+              <h4 class="font-serif text-xl font-bold text-forest-800 group-hover:text-forest-600 transition-colors">
+                Emotional Analysis & Sentiment System
+              </h4>
+              <p class="text-sm text-forest-600 leading-relaxed">
+                Utilized text preprocessors and Natural Language Processing modules to map, extract vector features, and classify written outputs into distinct sentiment categories (happy, neutral, sad, angry).
+              </p>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 bg-forest-50 text-forest-700 text-xs rounded">NLP</span>
+                <span class="px-2 py-0.5 bg-forest-50 text-forest-700 text-xs rounded">Python</span>
+                <span class="px-2 py-0.5 bg-forest-50 text-forest-700 text-xs rounded">Text Classification</span>
+              </div>
+            </div>
+            <div class="md:w-1/3 flex flex-col justify-between items-start md:items-end md:text-right">
+              <span class="text-xs font-semibold text-forest-400">Academic Task</span>
+              <a href="https://github.com/sathwikareddygojuru" target="_blank" class="mt-4 flex items-center space-x-2 text-sm font-semibold text-forest-800 hover:text-forest-600 transition-colors">
+                <span>View Project</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 3: Weather Forecast -->
+          <div class="p-8 bg-white border border-forest-100 rounded-3xl shadow-sm hover:border-forest-400 transition-all group flex flex-col md:flex-row gap-6">
+            <div class="md:w-2/3 space-y-4">
+              <div class="inline-block px-2.5 py-1 bg-blue-50 text-blue-800 rounded-md text-xs font-semibold uppercase tracking-wider">
+                AI Internship Work
+              </div>
+              <h4 class="font-serif text-xl font-bold text-forest-800 group-hover:text-forest-600 transition-colors">
+                Weather Report AI System
+              </h4>
+              <p class="text-sm text-forest-600 leading-relaxed">
+                Developed an AI-backed forecast dashboard predicting metrics like humidity, rainfall percentages, and short-term temperature changes using real-time regression networks and simple UI templates.
+              </p>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 bg-forest-50 text-forest-700 text-xs rounded">AI Forecasters</span>
+                <span class="px-2 py-0.5 bg-forest-50 text-forest-700 text-xs rounded">Python</span>
+                <span class="px-2 py-0.5 bg-forest-50 text-forest-700 text-xs rounded">SkillDzire Internship</span>
+              </div>
+            </div>
+            <div class="md:w-1/3 flex flex-col justify-between items-start md:items-end md:text-right">
+              <span class="text-xs font-semibold text-forest-400">May — June 2025</span>
+              <a href="https://github.com/sathwikareddygojuru" target="_blank" class="mt-4 flex items-center space-x-2 text-sm font-semibold text-forest-800 hover:text-forest-600 transition-colors">
+                <span>View Code</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CREDENTIALS & ACHIEVEMENTS SECTION -->
+      <section id="credentials" class="space-y-8 scroll-mt-12">
+        <div class="flex items-center space-x-4">
+          <h3 class="font-serif text-2xl lg:text-3xl font-bold text-forest-800">Credentials & Achievements</h3>
+          <div class="h-px bg-forest-100 flex-grow"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          
+          <!-- Certifications Card -->
+          <div class="p-6 bg-white border border-forest-100 rounded-2xl space-y-4">
+            <h4 class="font-serif text-lg font-bold text-forest-800 flex items-center space-x-2">
+              <span class="p-1.5 bg-forest-50 text-forest-700 rounded-lg"><i data-lucide="award" class="w-4 h-4"></i></span>
+              <span>Certificates</span>
+            </h4>
+            <ul class="space-y-3">
+              <li class="flex items-start space-x-2 text-sm text-forest-600">
+                <span class="text-forest-800 font-bold mr-1">•</span>
+                <span>Oracle Certification</span>
+              </li>
+              <li class="flex items-start space-x-2 text-sm text-forest-600">
+                <span class="text-forest-800 font-bold mr-1">•</span>
+                <span>Python Essentials 1 <span class="text-xs text-forest-400 block">(Cisco Networking Academy)</span></span>
+              </li>
+              <li class="flex items-start space-x-2 text-sm text-forest-600">
+                <span class="text-forest-800 font-bold mr-1">•</span>
+                <span>Introduction to Cybersecurity <span class="text-xs text-forest-400 block">(Cisco Networking Academy)</span></span>
+              </li>
+              <li class="flex items-start space-x-2 text-sm text-forest-600">
+                <span class="text-forest-800 font-bold mr-1">•</span>
+                <span>Cybersecurity MOOC Course <span class="text-xs text-forest-400 block">(CySecK)</span></span>
+              </li>
+              <li class="flex items-start space-x-2 text-sm text-forest-600">
+                <span class="text-forest-800 font-bold mr-1">•</span>
+                <span>All India Career Summit Participant <span class="text-xs text-forest-400 block">(Aptus Technologies)</span></span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Achievements Card -->
+          <div class="p-6 bg-white border border-forest-100 rounded-2xl space-y-4">
+            <h4 class="font-serif text-lg font-bold text-forest-800 flex items-center space-x-2">
+              <span class="p-1.5 bg-forest-50 text-forest-700 rounded-lg"><i data-lucide="zap" class="w-4 h-4"></i></span>
+              <span>Major Milestones</span>
+            </h4>
+            <ul class="space-y-4">
+              <li class="space-y-1">
+                <h5 class="text-sm font-semibold text-forest-800">Bootcamp: 5G Security</h5>
+                <p class="text-xs text-forest-500">Organized by ISEA Phase-III & C3S at IIT Hyderabad (March 2026)</p>
+              </li>
+              <li class="space-y-1">
+                <h5 class="text-sm font-semibold text-forest-800">UNI6CTF 1.0 - Rank 69</h5>
+                <p class="text-xs text-forest-500">Ranked 69th Nationally out of key engineering universities with Team Code Jack (April 2026)</p>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="scroll-mt-12 bg-forest-800 text-forest-50 rounded-3xl p-8 lg:p-12 space-y-6">
+        <h3 class="font-serif text-3xl lg:text-4xl font-semibold">Let’s secure the digital frontier.</h3>
+        <p class="text-forest-200 text-sm lg:text-base max-w-2xl leading-relaxed">
+          I am eager to expand my expertise in core Cyber Security initiatives, AI safety, or general cloud infrastructure internships. Drop me an email or find me online!
+        </p>
+
+        <div class="flex flex-wrap gap-4 pt-4">
+          <a href="mailto:sathwikareddygojuru@gmail.com" class="px-6 py-3 bg-white text-forest-800 rounded-full text-sm font-bold shadow-sm hover:bg-forest-100 transition-colors inline-flex items-center space-x-2">
+            <i data-lucide="mail" class="w-4 h-4"></i>
+            <span>Send Email</span>
+          </a>
+          <a href="https://github.com/sathwikareddygojuru" target="_blank" class="px-6 py-3 bg-forest-700 text-forest-100 rounded-full text-sm font-semibold hover:bg-forest-600 transition-colors inline-flex items-center space-x-2">
+            <i data-lucide="github" class="w-4 h-4"></i>
+            <span>GitHub Profile</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Minimal footer -->
+      <footer class="text-center text-xs text-forest-400 pt-8 border-t border-forest-100">
+        <p>© 2026 Gojuru Sathwika Reddy. All rights reserved.</p>
+        <p class="mt-1">ID: 23R11A62B4 — Cyber Security Engineer Portfolio</p>
+      </footer>
+
+    </main>
+
+  </div>
+
+  <!-- ACTIVE NAV HIGHLIGHT INTERACTIVE SCRIPT -->
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // Scroll-triggered navigation highlighting
+    const sections = document.querySelectorAll('section');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        if (pageYOffset >= (sectionTop - 150)) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href').includes(current)) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
